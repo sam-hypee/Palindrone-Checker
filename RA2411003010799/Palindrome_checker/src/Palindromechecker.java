@@ -33,4 +33,5 @@ class Palindrome_checker {
 
         scanner.close();
     }
+
 }
