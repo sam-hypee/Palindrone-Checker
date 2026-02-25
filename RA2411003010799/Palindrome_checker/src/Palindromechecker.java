@@ -5,6 +5,12 @@ import java.util.Stack;
 class Palindrome_checker {
 
     public static void main(String[] args) {
+         System.out.println("      Palindrome Checker App     ");
+
+            System.out.println("Version: 1.0");
+            System.out.println("Welcome to the Palindrome Checker Application!");
+            System.out.println("---------------------------------");
+
 
         Scanner scanner = new Scanner(System.in);
 
@@ -35,3 +41,4 @@ class Palindrome_checker {
     }
 
 }
+
