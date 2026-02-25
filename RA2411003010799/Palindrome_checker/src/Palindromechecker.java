@@ -6,39 +6,42 @@ class Palindrome_checker {
 
     public static void main(String[] args) {
          System.out.println("      Palindrome Checker App     ");
-
-            System.out.println("Version: 1.0");
-            System.out.println("Welcome to the Palindrome Checker Application!");
-            System.out.println("---------------------------------");
-
+        System.out.println("Version: 1.0");
+        System.out.println("Character Array Based Check");
+        System.out.println("---------------------------------");
 
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter a word: ");
         String word = scanner.nextLine();
 
-        Stack<Character> stack = new Stack<>();
+        // Convert String to char array
+        char[] characters = word.toCharArray();
 
-        // Push characters into stack
-        for (char c : word.toCharArray()) {
-            stack.push(c);
+        // Two-pointer approach
+        int start = 0;
+        int end = characters.length - 1;
+
+        boolean isPalindrome = true;
+
+        while (start < end) {
+            if (characters[start] != characters[end]) {
+                isPalindrome = false;
+                break;
+            }
+            start++;
+            end--;
         }
 
-        String reversed = "";
-
-        // Pop characters to reverse
-        while (!stack.isEmpty()) {
-            reversed += stack.pop();
-        }
-
-        if (word.equals(reversed)) {
-            System.out.println("Palindrome using Stack");
+        if (isPalindrome) {
+            System.out.println(word + " is a Palindrome.");
         } else {
-            System.out.println("Not Palindrome");
+            System.out.println(word + " is NOT a Palindrome.");
         }
 
         scanner.close();
     }
 
 }
+
 
