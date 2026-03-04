@@ -7,7 +7,6 @@ class Palindromechecker {
         System.out.println("Version: 1.0");
         System.out.println("Character Array Based Check");
         System.out.println("---------------------------------");
-
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter a word: ");
